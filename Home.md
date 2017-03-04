@@ -1,0 +1,1 @@
+![Hint Note](http://i.imgur.com/0ARI6my.png)
